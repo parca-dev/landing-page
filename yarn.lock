@@ -1291,7 +1291,7 @@
   resolved "https://registry.yarnpkg.com/@expo/sudo-prompt/-/sudo-prompt-9.3.2.tgz#0fd2813402a42988e49145cab220e25bea74b308"
   integrity sha512-HHQigo3rQWKMDzYDLkubN5WQOYXJJE2eNqIQC2axC2iO3mHdwnIR7FgZVvHWtBwAdzBgAP0ECp8KqS8TiMKvgw==
 
-"@gatsbyjs/parcel-namer-relative-to-cwd@^2.16.0":
+"@gatsbyjs/parcel-namer-relative-to-cwd@2.16.1":
   version "2.16.1"
   resolved "https://registry.yarnpkg.com/@gatsbyjs/parcel-namer-relative-to-cwd/-/parcel-namer-relative-to-cwd-2.16.1.tgz#b03c90e099d1a469be14bab2a50ae10eb5b639b9"
   integrity sha512-9JXf7mDe1N/CHNnRaQab0b/vrrNh2kS2eKb1JQ0ahINvBvjUJ0UPTMUr4gvf9jLmJo6s9dg7VeHKCp7RKUhLSA==
@@ -3291,7 +3291,7 @@ axe-core@^4.10.0:
   resolved "https://registry.yarnpkg.com/axe-core/-/axe-core-4.14.1.tgz#14d8a6f3f085afd126b8b5ca1e42e50e17fb1d99"
   integrity sha512-FHfa+lmNjQZfJz1q8wKqIDwC6DExcHt/pkjNQb09a3NPjCKg2rhu5qb2S4r76ASyFNNtuFooJpZe37OgudVGtQ==
 
-axios@^1.6.4:
+axios@^1.13.5:
   version "1.23.0"
   resolved "https://registry.yarnpkg.com/axios/-/axios-1.23.0.tgz#7050cdbeb0e85d68621cb315f5a7eda988df9c0b"
   integrity sha512-S/cGPf+AbgUwF3JU0/oGMEcYCKIcO7srHhHN+Y72g1cP/3pk/S0a7jF8plEXjc+d4QxmTshmK3m7tvSYnEYuCQ==
@@ -3378,7 +3378,7 @@ babel-plugin-polyfill-regenerator@^0.6.5, babel-plugin-polyfill-regenerator@^0.6
   dependencies:
     "@babel/helper-define-polyfill-provider" "^0.6.8"
 
-babel-plugin-remove-graphql-queries@^5.16.0, babel-plugin-remove-graphql-queries@^5.16.1:
+babel-plugin-remove-graphql-queries@^5.16.1:
   version "5.16.1"
   resolved "https://registry.yarnpkg.com/babel-plugin-remove-graphql-queries/-/babel-plugin-remove-graphql-queries-5.16.1.tgz#d4685ffef6cbc46243f7199a55b78ccd73d02c23"
   integrity sha512-WbxrK/pK20+LDT0TvgxDALL1+rgQDdM8EdxZuPsnVWm/yUsurQirOd73h9TUYVZ9phDyzvXA42b1GsttjGBR8Q==
@@ -3430,7 +3430,7 @@ babel-preset-fbjs@^3.4.0:
     "@babel/plugin-transform-template-literals" "^7.0.0"
     babel-plugin-syntax-trailing-function-commas "^7.0.0-beta.0"
 
-babel-preset-gatsby@^3.16.0:
+babel-preset-gatsby@^3.16.1:
   version "3.16.1"
   resolved "https://registry.yarnpkg.com/babel-preset-gatsby/-/babel-preset-gatsby-3.16.1.tgz#019ac66ccfe0910d98d3ebdc6c538c5a1aca1fcc"
   integrity sha512-exgt7gCYdCBcUuUtVc8z/VpSf6rQAe2xIZyDtZY9+/1i3UuWWqcYG5TYTe6WZdCcC+Lrc8Liu0FsfQfkyQmccw==
@@ -4387,7 +4387,7 @@ css-minimizer-webpack-plugin@^2.0.0:
     serialize-javascript "^5.0.1"
     source-map "^0.6.1"
 
-css-select@^4.1.3, css-select@^4.2.1:
+css-select@^4.1.3:
   version "4.3.0"
   resolved "https://registry.yarnpkg.com/css-select/-/css-select-4.3.0.tgz#db7129b2846662fd8628cfc496abb2b59e41529b"
   integrity sha512-wPpOYtnsVontu2mODhA19JrqWxNsfdatRKd64kmpRbQgh1KtItko5sTnEpPdpSaJszTOhEMlF/RPz28qj4HqhQ==
@@ -4398,6 +4398,17 @@ css-select@^4.1.3, css-select@^4.2.1:
     domutils "^2.8.0"
     nth-check "^2.0.1"
 
+css-select@^5.1.0:
+  version "5.2.2"
+  resolved "https://registry.yarnpkg.com/css-select/-/css-select-5.2.2.tgz#01b6e8d163637bb2dd6c982ca4ed65863682786e"
+  integrity sha512-TizTzUddG/xYLA3NXodFM0fSbNizXjOKhqiQQwvhlspadZokn1KDy0NZFS0wuEubIYAV5/c1/lAr0TaaFXEXzw==
+  dependencies:
+    boolbase "^1.0.0"
+    css-what "^6.1.0"
+    domhandler "^5.0.2"
+    domutils "^3.0.1"
+    nth-check "^2.0.1"
+
 css-tree@^1.1.2, css-tree@^1.1.3:
   version "1.1.3"
   resolved "https://registry.yarnpkg.com/css-tree/-/css-tree-1.1.3.tgz#eb4870fb6fd7707327ec95c2ff2ab09b5e8db91d"
@@ -4406,7 +4417,7 @@ css-tree@^1.1.2, css-tree@^1.1.3:
     mdn-data "2.0.14"
     source-map "^0.6.1"
 
-css-what@^6.0.1:
+css-what@^6.0.1, css-what@^6.1.0:
   version "6.2.2"
   resolved "https://registry.yarnpkg.com/css-what/-/css-what-6.2.2.tgz#cdcc8f9b6977719fdfbd1de7aec24abf756b9dea"
   integrity sha512-u/O3vwbptzhMs3L1fQE82ZSLHQQfto5gyZzwteVIEyeaY5Fc7R4dapF/BvRoSYFeqfBk4m0V1Vafq5Pjv25wvA==
@@ -4735,7 +4746,16 @@ dom-serializer@^1.0.1:
     domhandler "^4.2.0"
     entities "^2.0.0"
 
-domelementtype@^2.0.1, domelementtype@^2.2.0:
+dom-serializer@^2.0.0:
+  version "2.0.0"
+  resolved "https://registry.yarnpkg.com/dom-serializer/-/dom-serializer-2.0.0.tgz#e41b802e1eedf9f6cae183ce5e622d789d7d8e53"
+  integrity sha512-wIkAryiqt/nV5EQKqQpo3SToSOV9J0DnbJqwK7Wv/Trc92zIAYZ4FlMu+JPFW1DfGFt81ZTCGgDEabffXeLyJg==
+  dependencies:
+    domelementtype "^2.3.0"
+    domhandler "^5.0.2"
+    entities "^4.2.0"
+
+domelementtype@^2.0.1, domelementtype@^2.2.0, domelementtype@^2.3.0:
   version "2.3.0"
   resolved "https://registry.yarnpkg.com/domelementtype/-/domelementtype-2.3.0.tgz#5c45e8e869952626331d7aab326d01daf65d589d"
   integrity sha512-OLETBj6w0OsagBwdXnPdN0cnMfF9opN69co+7ZrbfPGrdpPVNBUj02spi6B1N7wChLQiPn4CSH/zJvXw56gmHw==
@@ -4747,6 +4767,13 @@ domhandler@^4.0.0, domhandler@^4.2.0, domhandler@^4.3.1:
   dependencies:
     domelementtype "^2.2.0"
 
+domhandler@^5.0.2, domhandler@^5.0.3:
+  version "5.0.3"
+  resolved "https://registry.yarnpkg.com/domhandler/-/domhandler-5.0.3.tgz#cc385f7f751f1d1fc650c21374804254538c7d31"
+  integrity sha512-cgwlv/1iFQiFnU96XXgROh8xTeetsnJiDsTc7TYCLFd9+/WNkIqPTxiM/8pSd8VIrhXGTf1Ny1q1hquVqDJB5w==
+  dependencies:
+    domelementtype "^2.3.0"
+
 domutils@^2.5.2, domutils@^2.8.0:
   version "2.8.0"
   resolved "https://registry.yarnpkg.com/domutils/-/domutils-2.8.0.tgz#4437def5db6e2d1f5d6ee859bd95ca7d02048135"
@@ -4755,6 +4782,15 @@ domutils@^2.5.2, domutils@^2.8.0:
     dom-serializer "^1.0.1"
     domelementtype "^2.2.0"
     domhandler "^4.2.0"
+
+domutils@^3.0.1:
+  version "3.2.2"
+  resolved "https://registry.yarnpkg.com/domutils/-/domutils-3.2.2.tgz#edbfe2b668b0c1d97c24baf0f1062b132221bc78"
+  integrity sha512-6kZKyUajlDuqlHKVX1w7gyslj9MPIXzIFiz/rGu35uC1wMi+kMhQwGhl4lt9unC9Vb9INnY9Z3/ZA3+FhASLaw==
+  dependencies:
+    dom-serializer "^2.0.0"
+    domelementtype "^2.3.0"
+    domhandler "^5.0.3"
 
 dot-case@^3.0.4:
   version "3.0.4"
@@ -4894,7 +4930,7 @@ entities@^2.0.0:
   resolved "https://registry.yarnpkg.com/entities/-/entities-2.2.0.tgz#098dc90ebb83d8dffa089d55256b351d34c4da55"
   integrity sha512-p92if5Nz619I0w+akJrLZH0MX0Pb5DX39XOwQTtXSdQQOaYH03S1uIQp4mhOZtAXrxq4ViO67YTiLBo2638o9A==
 
-entities@^4.4.0:
+entities@^4.2.0, entities@^4.4.0:
   version "4.5.0"
   resolved "https://registry.yarnpkg.com/entities/-/entities-4.5.0.tgz#5d268ea5e7113ec74c4d033b79ea5a35a488fb48"
   integrity sha512-V0hjH4dGPh9Ao5p0MoRY6BVqtwCjhz6vI5LT8AJ55H+4g9/4vbHx1I54fS0XuclLhDHArPQCiMjDxjaL8fPxhw==
@@ -5958,7 +5994,7 @@ gatsby-alias-imports@1.0.6:
   resolved "https://registry.yarnpkg.com/gatsby-alias-imports/-/gatsby-alias-imports-1.0.6.tgz#1836b223b60e874dfa7a6a69813545ab0f7c3cea"
   integrity sha512-v8RdbmSFenNxaifo118utlfdxqvJbBWv7Ygfb0kQm2ZLrW1meu8ARjx3gAZExfSwFmMhyyiUltOvQSVDy0Jrsw==
 
-gatsby-cli@^5.16.0:
+gatsby-cli@^5.16.1:
   version "5.16.1"
   resolved "https://registry.yarnpkg.com/gatsby-cli/-/gatsby-cli-5.16.1.tgz#fefbacbc14cc82fbed4360c3884a4a71eb651566"
   integrity sha512-QsBwqdSespIZ0p4wT6N1TuyO0XRN52Kf6EszWnXY2w9uJRdwL1zVVoC+f03N31HSvZcMw3o8rnqm3xxjGrlwAA==
@@ -6004,7 +6040,7 @@ gatsby-cli@^5.16.0:
     yoga-layout-prebuilt "^1.10.0"
     yurnalist "^2.1.0"
 
-gatsby-core-utils@^4.0.0, gatsby-core-utils@^4.16.0, gatsby-core-utils@^4.16.1:
+gatsby-core-utils@^4.0.0, gatsby-core-utils@^4.16.1:
   version "4.16.1"
   resolved "https://registry.yarnpkg.com/gatsby-core-utils/-/gatsby-core-utils-4.16.1.tgz#93bdf1a45b2bbadfff3ac9cb95eb0f9510c479af"
   integrity sha512-jUGT0x4T6Q05hBKsvfdGh/Oam9l1n3WWKfRIla3xXvMYe2ydQeAi7+aV9TZivzil/QHR/5fkoECG9wAW9Xo/fg==
@@ -6026,12 +6062,12 @@ gatsby-core-utils@^4.0.0, gatsby-core-utils@^4.16.0, gatsby-core-utils@^4.16.1:
     tmp "^0.2.1"
     xdg-basedir "^4.0.0"
 
-gatsby-graphiql-explorer@^3.16.0:
+gatsby-graphiql-explorer@^3.16.1:
   version "3.16.1"
   resolved "https://registry.yarnpkg.com/gatsby-graphiql-explorer/-/gatsby-graphiql-explorer-3.16.1.tgz#d46ab9e54a8c2ea7c8545bc3fba5c8130e0fece3"
   integrity sha512-p7YxqWVbY/TvuPixah3X2O4gQvJ6R1u/cHRPyIMpGWqnbNszTxudqo7WslL6FMBzoWcHfjQUjiGlec0cnYAciQ==
 
-gatsby-legacy-polyfills@^3.16.0, gatsby-legacy-polyfills@^3.16.1:
+gatsby-legacy-polyfills@^3.16.1:
   version "3.16.1"
   resolved "https://registry.yarnpkg.com/gatsby-legacy-polyfills/-/gatsby-legacy-polyfills-3.16.1.tgz#9a2057eca5881d514256f62077a36a402c226f26"
   integrity sha512-5UULk7QSq+HVZkkR2aPZPjz+TezmuRARhqhNV8n97Twt/mLiTgg6wYTD7MlFhKVYVoyREK5z1S0bcFZHWNkb5A==
@@ -6039,7 +6075,7 @@ gatsby-legacy-polyfills@^3.16.0, gatsby-legacy-polyfills@^3.16.1:
     "@babel/runtime" "^7.20.13"
     core-js-compat "3.31.0"
 
-gatsby-link@^5.16.0:
+gatsby-link@^5.16.1:
   version "5.16.1"
   resolved "https://registry.yarnpkg.com/gatsby-link/-/gatsby-link-5.16.1.tgz#58d5f3dd67310bd08b4e352dc60bdc81000b95b1"
   integrity sha512-Wi+5Kk72eBKFut2kGOclO/PAhUvwL63TRhFzN7ddutm3DcaiZi1iaUN9ApTl00NLHh0fEN+8GEbDkzf3zfiLFw==
@@ -6048,7 +6084,7 @@ gatsby-link@^5.16.0:
     gatsby-page-utils "^3.16.1"
     prop-types "^15.8.1"
 
-gatsby-page-utils@^3.16.0, gatsby-page-utils@^3.16.1:
+gatsby-page-utils@^3.16.1:
   version "3.16.1"
   resolved "https://registry.yarnpkg.com/gatsby-page-utils/-/gatsby-page-utils-3.16.1.tgz#f5fed58c14c4e31c3524c649c77a63123c43f529"
   integrity sha512-LD8TINLe0hHPDLhe3T3XyeyaCSEhtgPo6o7PH8k8DVZ9fBVHjMYsro7Hl4ROc4cmUC4gT0OCiANqd1x5CQ7mzA==
@@ -6062,12 +6098,12 @@ gatsby-page-utils@^3.16.0, gatsby-page-utils@^3.16.1:
     lodash "^4.17.21"
     micromatch "^4.0.5"
 
-gatsby-parcel-config@1.16.0:
-  version "1.16.0"
-  resolved "https://registry.yarnpkg.com/gatsby-parcel-config/-/gatsby-parcel-config-1.16.0.tgz#c7a3a15a5e705e55962510c670f04b77418e7162"
-  integrity sha512-hc9usoJm/Tr/hS66gxl/gMIJxp+Z9W+YvtiEab3VlZJYaIgK/XysH7p65C/CMAL0qgMnIr8Imwsz+63+MkN/Kg==
+gatsby-parcel-config@1.16.1:
+  version "1.16.1"
+  resolved "https://registry.yarnpkg.com/gatsby-parcel-config/-/gatsby-parcel-config-1.16.1.tgz#7ab4e20947c481dadf46ed1594d0ada8c2d3f974"
+  integrity sha512-Dh7UkkHIos2tSugT1bRwE3TfTP32TlxSw0tmZq8YG00TuN1SCuJER5oYaVpetMyZeeBI0Qh8GjnZv8y0N3QtLw==
   dependencies:
-    "@gatsbyjs/parcel-namer-relative-to-cwd" "^2.16.0"
+    "@gatsbyjs/parcel-namer-relative-to-cwd" "2.16.1"
     "@parcel/bundler-default" "2.8.3"
     "@parcel/compressor-raw" "2.8.3"
     "@parcel/namer-default" "2.8.3"
@@ -6080,34 +6116,34 @@ gatsby-parcel-config@1.16.0:
     "@parcel/transformer-js" "2.8.3"
     "@parcel/transformer-json" "2.8.3"
 
-gatsby-plugin-image@3.16.0:
-  version "3.16.0"
-  resolved "https://registry.yarnpkg.com/gatsby-plugin-image/-/gatsby-plugin-image-3.16.0.tgz#eeeb504673a60666acd8617ec2cc396dc7e20588"
-  integrity sha512-1RCXMce7iHr7XwilgffkOPXdcdRbb6AyRCRRW4xUJLBQnwcDpthiznNh/iBy1ZAa5ssDCh6K71KTB7dkuarojw==
+gatsby-plugin-image@3.16.1:
+  version "3.16.1"
+  resolved "https://registry.yarnpkg.com/gatsby-plugin-image/-/gatsby-plugin-image-3.16.1.tgz#3e4c463762e696d85783f039b53579f1d854d6e9"
+  integrity sha512-gasWlEuJbEU7+h/jdMrs6AHhDazoG2xv1/Gg0NIjBXkFIaFoyA2CvID6VDa6e5MdVXMds9Um+6wcqbhk35LlFA==
   dependencies:
     "@babel/code-frame" "^7.18.6"
     "@babel/parser" "^7.20.13"
     "@babel/runtime" "^7.20.13"
     "@babel/traverse" "^7.20.13"
     babel-jsx-utils "^1.1.0"
-    babel-plugin-remove-graphql-queries "^5.16.0"
+    babel-plugin-remove-graphql-queries "^5.16.1"
     camelcase "^6.3.0"
     chokidar "^3.6.0"
     common-tags "^1.8.2"
     fs-extra "^11.2.0"
-    gatsby-core-utils "^4.16.0"
-    gatsby-plugin-utils "^4.16.0"
+    gatsby-core-utils "^4.16.1"
+    gatsby-plugin-utils "^4.16.1"
     objectFitPolyfill "^2.3.5"
     prop-types "^15.8.1"
 
-gatsby-plugin-manifest@5.16.0:
-  version "5.16.0"
-  resolved "https://registry.yarnpkg.com/gatsby-plugin-manifest/-/gatsby-plugin-manifest-5.16.0.tgz#5462f503d3eb5121c4d8ac751bc706829b51a840"
-  integrity sha512-2lGnuA0Vg09yOKJIF2edTkXmtUhXNupWFDV2OIk2j2dP52P0Ezg4pLYYtM4UdtGpgqirMvwHRhgVxH/LElKHUg==
+gatsby-plugin-manifest@5.17.0:
+  version "5.17.0"
+  resolved "https://registry.yarnpkg.com/gatsby-plugin-manifest/-/gatsby-plugin-manifest-5.17.0.tgz#b3e2f2fc5acbf7301e637c6c2507d5b4434b335a"
+  integrity sha512-Yyzq3ZFibXqcXs/zIRPwgO18pwMc83PnZN5h9vx2EDSp8kXi5R0ggWH9bNRU6Fv4+F8m8M4tTs4M46hUwzOzMg==
   dependencies:
     "@babel/runtime" "^7.20.13"
-    gatsby-core-utils "^4.16.0"
-    gatsby-plugin-utils "^4.16.0"
+    gatsby-core-utils "^4.16.1"
+    gatsby-plugin-utils "^4.16.1"
     semver "^7.5.3"
     sharp "^0.32.6"
 
@@ -6123,7 +6159,7 @@ gatsby-plugin-netlify@5.1.1:
     lodash.mergewith "^4.6.2"
     webpack-assets-manifest "^5.0.6"
 
-gatsby-plugin-page-creator@^5.16.0:
+gatsby-plugin-page-creator@^5.16.1:
   version "5.16.1"
   resolved "https://registry.yarnpkg.com/gatsby-plugin-page-creator/-/gatsby-plugin-page-creator-5.16.1.tgz#675c110eb6c94dd7c3aec6d1db28565af94ef3af"
   integrity sha512-560fWdflq4178wozkA8xBSDhpT1NPWuChanUeFCH3PoRVLL+vq8k9McbsroicXaCzGTf/dmcyJciepcKwDAuIg==
@@ -6140,25 +6176,25 @@ gatsby-plugin-page-creator@^5.16.0:
     globby "^11.1.0"
     lodash "^4.17.21"
 
-gatsby-plugin-postcss@6.16.0:
-  version "6.16.0"
-  resolved "https://registry.yarnpkg.com/gatsby-plugin-postcss/-/gatsby-plugin-postcss-6.16.0.tgz#6b0f9d8a5dbf852cd15fd4beba80d096c802fb1d"
-  integrity sha512-Th14k9lAfrDTZyNkbX5cBwZboBLmPEjb5hsxjYMoPhJqHqlPwskwU/CCqfjBUs3PKy3PLXf5vPXcsTgFw1TjwQ==
+gatsby-plugin-postcss@6.16.1:
+  version "6.16.1"
+  resolved "https://registry.yarnpkg.com/gatsby-plugin-postcss/-/gatsby-plugin-postcss-6.16.1.tgz#cc09fa51aac3394ee8d9638e96f84d71e7294b66"
+  integrity sha512-8BDRfo6fpotlC9pm+Rg/W1kyS/YT4rsa3tdh01mgUcDtbHMS1FjD9ydqWLqMJr2N0z/QywnDj+hTuUuBJ6d7Kw==
   dependencies:
     "@babel/runtime" "^7.20.13"
     postcss-loader "^7.3.4"
 
-gatsby-plugin-react-helmet@6.16.0:
-  version "6.16.0"
-  resolved "https://registry.yarnpkg.com/gatsby-plugin-react-helmet/-/gatsby-plugin-react-helmet-6.16.0.tgz#8a6fbef44652245abd3d7caf9b774716ebf9b41f"
-  integrity sha512-0iXshdRoPaeJ8xCTsBYTT6G7Txp9PcXDgotbzigdVGY6bXvFUSbEMFSVub7xtNKPX4LYnZkQxsjcOu0MXVFLuA==
+gatsby-plugin-react-helmet@6.16.1:
+  version "6.16.1"
+  resolved "https://registry.yarnpkg.com/gatsby-plugin-react-helmet/-/gatsby-plugin-react-helmet-6.16.1.tgz#9709f418859751166dece61ba1848a4b21941bbb"
+  integrity sha512-HGDYtKadMtnCPHxd0YGVX6DEFVQPrddYgO0jIPPbV5YP7i9XSw7N/Z5Tm8LzmKiJB7mZHhp4ZDSQwwvhX/+NIQ==
   dependencies:
     "@babel/runtime" "^7.20.13"
 
-gatsby-plugin-sharp@5.16.0:
-  version "5.16.0"
-  resolved "https://registry.yarnpkg.com/gatsby-plugin-sharp/-/gatsby-plugin-sharp-5.16.0.tgz#730dfdff479ef46b6c7f8eee2cd372ea69f847de"
-  integrity sha512-MYcvpSKM39iVvagjqxCQCYEbhwv4Ql6REp93qFRxARCaDJ50tRSLvAz/i9iI4oZs0He+3AANYN2SK/GxqwV4eQ==
+gatsby-plugin-sharp@5.16.1:
+  version "5.16.1"
+  resolved "https://registry.yarnpkg.com/gatsby-plugin-sharp/-/gatsby-plugin-sharp-5.16.1.tgz#deb5bd01745eb5c295bb38a8bfaa1ed068c91642"
+  integrity sha512-p5O2V4TYCT7+lTvVHbB74F82Bm51po/AEVx1Zz7+GBD5b/Qprf/gNJlR28p3i+FCyaoFEsDA0/klvU6s7FBYpA==
   dependencies:
     "@babel/runtime" "^7.20.13"
     async "^3.2.5"
@@ -6166,17 +6202,17 @@ gatsby-plugin-sharp@5.16.0:
     debug "^4.3.4"
     filenamify "^4.3.0"
     fs-extra "^11.2.0"
-    gatsby-core-utils "^4.16.0"
-    gatsby-plugin-utils "^4.16.0"
+    gatsby-core-utils "^4.16.1"
+    gatsby-plugin-utils "^4.16.1"
     lodash "^4.17.21"
     probe-image-size "^7.2.3"
     semver "^7.5.3"
     sharp "^0.32.6"
 
-gatsby-plugin-sitemap@6.16.0:
-  version "6.16.0"
-  resolved "https://registry.yarnpkg.com/gatsby-plugin-sitemap/-/gatsby-plugin-sitemap-6.16.0.tgz#b7c7edc5b47d3660ef20c0c2728a1fb99efb45f9"
-  integrity sha512-qZhPkYdjgddHxqOdq7vpMVL7PjUZGFITLsQC9Y8l1wsFQ+HXAR8ngpM0BeKwTnhGgGww4RD3b4wZMVjxagfkMw==
+gatsby-plugin-sitemap@6.16.1:
+  version "6.16.1"
+  resolved "https://registry.yarnpkg.com/gatsby-plugin-sitemap/-/gatsby-plugin-sitemap-6.16.1.tgz#26fdee7b14b4ba46324bfeeabb5f5a34b697ba59"
+  integrity sha512-lqpM5N27JxxtRJ9A7H6EeWkvjMKn+PXKFWGFCau/97Oe/lrKCQXCYNs1xtvxhnPXOMhFw22pAPlFIayAtpyawQ==
   dependencies:
     "@babel/runtime" "^7.20.13"
     common-tags "^1.8.2"
@@ -6191,7 +6227,7 @@ gatsby-plugin-svgr-svgo@2.0.0:
     svgo "^2.8.0"
     svgo-loader "^3.0.0"
 
-gatsby-plugin-typescript@^5.16.0:
+gatsby-plugin-typescript@^5.16.1:
   version "5.16.1"
   resolved "https://registry.yarnpkg.com/gatsby-plugin-typescript/-/gatsby-plugin-typescript-5.16.1.tgz#a1f6e6031adb7906a81cd9d556635e41b69b9bf2"
   integrity sha512-ayS9J0mokvRbeZm/UnY+sjxTOjZhd7EwjA1gaCEytZ2GTA4mVKhBXV6csMiApbmaVzeBQPUs9PyE8qQHDw7uEQ==
@@ -6204,7 +6240,7 @@ gatsby-plugin-typescript@^5.16.0:
     "@babel/runtime" "^7.20.13"
     babel-plugin-remove-graphql-queries "^5.16.1"
 
-gatsby-plugin-utils@^4.16.0, gatsby-plugin-utils@^4.16.1:
+gatsby-plugin-utils@^4.16.1:
   version "4.16.1"
   resolved "https://registry.yarnpkg.com/gatsby-plugin-utils/-/gatsby-plugin-utils-4.16.1.tgz#6704a4aa3a114700e2cdc0edcb7da65f3af0380a"
   integrity sha512-hiX5AW8LJqsTr18Xi5EnArGhtQIxgy+zZ4EhcmMu/CHyCC3viHBcoIPHKMdWK1pCakxoORBSbDv6kQT6j0UWuw==
@@ -6219,7 +6255,7 @@ gatsby-plugin-utils@^4.16.0, gatsby-plugin-utils@^4.16.1:
     joi "^17.11.0"
     mime "^3.0.0"
 
-gatsby-react-router-scroll@^6.16.0:
+gatsby-react-router-scroll@^6.16.1:
   version "6.16.1"
   resolved "https://registry.yarnpkg.com/gatsby-react-router-scroll/-/gatsby-react-router-scroll-6.16.1.tgz#f312b159e978c6358ee9c978a62829447da8a434"
   integrity sha512-HR/ragkLkgCQMF+nBd13IHsnbe47PChgAouqZS+Ryl748ISHqN2q/NkryXooFzaFyh+BT7ceFopFqL2DotTczQ==
@@ -6227,48 +6263,48 @@ gatsby-react-router-scroll@^6.16.0:
     "@babel/runtime" "^7.20.13"
     prop-types "^15.8.1"
 
-gatsby-script@^2.16.0:
+gatsby-script@^2.16.1:
   version "2.16.1"
   resolved "https://registry.yarnpkg.com/gatsby-script/-/gatsby-script-2.16.1.tgz#7a8cdf3e344fe72011c7ae111564518ea352abe9"
   integrity sha512-7OKTeevO2FSmL6oSXuIuyzTfYuO19g/7RneM59cFwPLeKGjmH/fYKgKTOLdwlSMPfttpzsi595nYQTcVCb29jw==
 
-gatsby-sharp@^1.16.0, gatsby-sharp@^1.16.1:
+gatsby-sharp@^1.16.1:
   version "1.16.1"
   resolved "https://registry.yarnpkg.com/gatsby-sharp/-/gatsby-sharp-1.16.1.tgz#ecae0a5c20bba20bf3206e4a61cdd0e3caa6c01e"
   integrity sha512-T3XoZQN3txYYzKVb/cHcyZtkSb4Rk1nzJ0yApAmDVlEeYhvTMJYIKEDMOhij4oQhMr/Ldx9uRUSHpB4KvAIGxw==
   dependencies:
     sharp "^0.32.6"
 
-gatsby-source-filesystem@5.16.0:
-  version "5.16.0"
-  resolved "https://registry.yarnpkg.com/gatsby-source-filesystem/-/gatsby-source-filesystem-5.16.0.tgz#5b476ca3201a2afbccd0bafb3c4597e5140de06c"
-  integrity sha512-z64lyDaonLpD1fHV8s9MYVBz2z6Mv3jwEntwt/KA4QKPJsH/qD1eKZ0OBSilGqEadzLw7EcgTGkTXBAz1gd8fg==
+gatsby-source-filesystem@5.16.1:
+  version "5.16.1"
+  resolved "https://registry.yarnpkg.com/gatsby-source-filesystem/-/gatsby-source-filesystem-5.16.1.tgz#6debe30cd08baa295189e36ff4b14f37316758ee"
+  integrity sha512-lFUZ/8zv2eiC3yRtYe0/60y5AXAX/qlGmp5oxSythh16O0drVXsd98L8DDljh73HrwEMXsTlQfjbjLBpERZBng==
   dependencies:
     "@babel/runtime" "^7.20.13"
     chokidar "^3.6.0"
     file-type "^16.5.4"
     fs-extra "^11.2.0"
-    gatsby-core-utils "^4.16.0"
+    gatsby-core-utils "^4.16.1"
     mime "^3.0.0"
     pretty-bytes "^5.6.0"
     valid-url "^1.0.9"
     xstate "^4.38.0"
 
-gatsby-transformer-sharp@5.16.0:
-  version "5.16.0"
-  resolved "https://registry.yarnpkg.com/gatsby-transformer-sharp/-/gatsby-transformer-sharp-5.16.0.tgz#625c7f994f3ec7813d107b86023df3d2d5562086"
-  integrity sha512-nRmA4JYfMjMP44T76HU8P56g2LnmdnN5LCLW0uJQBsbDKMCMnzxGyvNu3UPEqpQ+kfW9P6MVmDR50JAJezH9og==
+gatsby-transformer-sharp@5.16.1:
+  version "5.16.1"
+  resolved "https://registry.yarnpkg.com/gatsby-transformer-sharp/-/gatsby-transformer-sharp-5.16.1.tgz#299d90a0e7b266a76b25d9b0cd08f0cc1249a610"
+  integrity sha512-32JrikDoiW88bJ9hd5sWX7C3DauS3/uyvUPU+aiE1baSNFXV/Yo+psdIDpDX7XbWzIpcNnR7vSpnz2EfNqKlyg==
   dependencies:
     "@babel/runtime" "^7.20.13"
     bluebird "^3.7.2"
     common-tags "^1.8.2"
     fs-extra "^11.2.0"
-    gatsby-plugin-utils "^4.16.0"
+    gatsby-plugin-utils "^4.16.1"
     probe-image-size "^7.2.3"
     semver "^7.5.3"
     sharp "^0.32.6"
 
-gatsby-worker@^2.16.0:
+gatsby-worker@^2.16.1:
   version "2.16.1"
   resolved "https://registry.yarnpkg.com/gatsby-worker/-/gatsby-worker-2.16.1.tgz#d8935a168b0acaeded004d0caa40fb4dc78c9c81"
   integrity sha512-A6aSo8EBBKTKU1JuxZqBvy7ZM5ybF1Qi2SCIbgJCgzU4C+DApOX1Y0TIxcOkEjUga+83BJ6Rrda9BYu6mxm/rg==
@@ -6278,10 +6314,10 @@ gatsby-worker@^2.16.0:
     fs-extra "^11.2.0"
     signal-exit "^3.0.7"
 
-gatsby@5.16.1:
-  version "5.16.1"
-  resolved "https://registry.yarnpkg.com/gatsby/-/gatsby-5.16.1.tgz#7851b2cba91f3549eaba3cdc06ad3b939f89bb59"
-  integrity sha512-SwwQQBM2F9ze7jI2tlZzw1spppL036x8TQ9+/0MaRlGlc7qVaUYm1jUvaH4Nge0ck4tS9VFwB0MROBxlNed+WQ==
+gatsby@5.16.2:
+  version "5.16.2"
+  resolved "https://registry.yarnpkg.com/gatsby/-/gatsby-5.16.2.tgz#790293afe7fdbdc2b194623fdd2c7830bc462f5f"
+  integrity sha512-8+1Hpz9OFsaR9gXpBr3EhpPpiGKuhbCmb4NZnUpgQjt/cqfD1xckfs41PB+beKdpHLO0jm5UEPkTAk0q45rjaQ==
   dependencies:
     "@babel/code-frame" "^7.18.6"
     "@babel/core" "^7.20.12"
@@ -6317,13 +6353,13 @@ gatsby@5.16.1:
     address "1.2.2"
     anser "^2.1.1"
     autoprefixer "^10.4.14"
-    axios "^1.6.4"
+    axios "^1.13.5"
     babel-jsx-utils "^1.1.0"
     babel-loader "^8.3.0"
     babel-plugin-add-module-exports "^1.0.4"
     babel-plugin-dynamic-import-node "^2.3.3"
-    babel-plugin-remove-graphql-queries "^5.16.0"
-    babel-preset-gatsby "^3.16.0"
+    babel-plugin-remove-graphql-queries "^5.16.1"
+    babel-preset-gatsby "^3.16.1"
     better-opn "^2.1.1"
     bluebird "^3.7.2"
     body-parser "^2.2.2"
@@ -6364,19 +6400,19 @@ gatsby@5.16.1:
     find-cache-dir "^3.3.2"
     fs-exists-cached "1.0.0"
     fs-extra "^11.2.0"
-    gatsby-cli "^5.16.0"
-    gatsby-core-utils "^4.16.0"
-    gatsby-graphiql-explorer "^3.16.0"
-    gatsby-legacy-polyfills "^3.16.0"
-    gatsby-link "^5.16.0"
-    gatsby-page-utils "^3.16.0"
-    gatsby-parcel-config "1.16.0"
-    gatsby-plugin-page-creator "^5.16.0"
-    gatsby-plugin-typescript "^5.16.0"
-    gatsby-plugin-utils "^4.16.0"
-    gatsby-react-router-scroll "^6.16.0"
-    gatsby-script "^2.16.0"
-    gatsby-worker "^2.16.0"
+    gatsby-cli "^5.16.1"
+    gatsby-core-utils "^4.16.1"
+    gatsby-graphiql-explorer "^3.16.1"
+    gatsby-legacy-polyfills "^3.16.1"
+    gatsby-link "^5.16.1"
+    gatsby-page-utils "^3.16.1"
+    gatsby-parcel-config "1.16.1"
+    gatsby-plugin-page-creator "^5.16.1"
+    gatsby-plugin-typescript "^5.16.1"
+    gatsby-plugin-utils "^4.16.1"
+    gatsby-react-router-scroll "^6.16.1"
+    gatsby-script "^2.16.1"
+    gatsby-worker "^2.16.1"
     glob "^7.2.3"
     globby "^11.1.0"
     got "^11.8.6"
@@ -6385,13 +6421,11 @@ gatsby@5.16.1:
     graphql-http "^1.19.0"
     graphql-tag "^2.12.6"
     hasha "^5.2.2"
-    invariant "^2.2.4"
     is-relative "^1.0.0"
     is-relative-url "^3.0.0"
     joi "^17.9.2"
     json-loader "^0.5.7"
     latest-version "^7.0.0"
-    linkfs "^2.1.0"
     lmdb "2.5.3"
     lodash "^4.17.21"
     meant "^1.0.3"
@@ -6403,7 +6437,7 @@ gatsby@5.16.1:
     moment "^2.29.4"
     multer "^2.0.1"
     node-fetch "^2.6.11"
-    node-html-parser "^5.4.2"
+    node-html-parser "^7.1.0"
     normalize-path "^3.0.0"
     null-loader "^4.0.1"
     opentracing "^0.14.7"
@@ -6429,14 +6463,15 @@ gatsby@5.16.1:
     shallow-compare "^1.2.2"
     signal-exit "^3.0.7"
     slugify "^1.6.6"
-    socket.io "^4.8.1"
-    socket.io-client "^4.8.1"
+    socket.io "^4.8.3"
+    socket.io-client "^4.8.3"
     stack-trace "^0.0.10"
     string-similarity "^1.2.2"
     strip-ansi "^6.0.1"
     style-loader "^2.0.0"
     style-to-object "^0.4.1"
     terser-webpack-plugin "^5.3.9"
+    tiny-invariant "^1.3.3"
     tmp "^0.2.1"
     "true-case-path" "^2.2.1"
     type-of "^2.0.1"
@@ -6450,7 +6485,7 @@ gatsby@5.16.1:
     xstate "^4.38.0"
     yaml-loader "^0.8.0"
   optionalDependencies:
-    gatsby-sharp "^1.16.0"
+    gatsby-sharp "^1.16.1"
 
 generator-function@^2.0.0:
   version "2.0.1"
@@ -7656,11 +7691,6 @@ lines-and-columns@^1.1.6:
   resolved "https://registry.yarnpkg.com/lines-and-columns/-/lines-and-columns-1.2.4.tgz#eca284f75d2965079309dc0ad9255abb2ebc1632"
   integrity sha512-7ylylesZQ/PV29jhEDl3Ufjo6ZX7gCqJr5F7PKrqc93v7fzSymt1BpwEU8nAUXs8qzzvqhbjhK5QZg6Mt/HkBg==
 
-linkfs@^2.1.0:
-  version "2.1.0"
-  resolved "https://registry.yarnpkg.com/linkfs/-/linkfs-2.1.0.tgz#5cc774ad8ed6b0aae5a858bd67e3334cc300a917"
-  integrity sha512-kmsGcmpvjStZ0ATjuHycBujtNnXiZR28BTivEu0gAMDTT7GEyodcK6zSRtu6xsrdorrPZEIN380x7BD7xEYkew==
-
 linkify-it@^6.1.0:
   version "6.1.2"
   resolved "https://registry.yarnpkg.com/linkify-it/-/linkify-it-6.1.2.tgz#0dbd81d48966bec3be1b8272ba6ef7cb1cf775ce"
@@ -8638,12 +8668,12 @@ node-gyp-build-optional-packages@5.2.2:
   dependencies:
     detect-libc "^2.0.1"
 
-node-html-parser@^5.4.2:
-  version "5.4.2"
-  resolved "https://registry.yarnpkg.com/node-html-parser/-/node-html-parser-5.4.2.tgz#93e004038c17af80226c942336990a0eaed8136a"
-  integrity sha512-RaBPP3+51hPne/OolXxcz89iYvQvKOydaqoePpOgXcrOKZhjVIzmpKZz+Hd/RBO2/zN2q6CNJhQzucVz+u3Jyw==
+node-html-parser@^7.1.0:
+  version "7.1.0"
+  resolved "https://registry.yarnpkg.com/node-html-parser/-/node-html-parser-7.1.0.tgz#48e83bd705dd8b89415c00bf670aebfe267312d7"
+  integrity sha512-iJo8b2uYGT40Y8BTyy5ufL6IVbN8rbm/1QK2xffXU/1a/v3AAa0d1YAoqBNYqaS4R/HajkWIpIfdE6KcyFh1AQ==
   dependencies:
-    css-select "^4.2.1"
+    css-select "^5.1.0"
     he "1.2.0"
 
 node-int64@^0.4.0:
@@ -10543,7 +10573,7 @@ socket.io-adapter@~2.5.2:
     debug "~4.4.1"
     ws "^8.23.0"
 
-socket.io-client@^4.8.1:
+socket.io-client@^4.8.3:
   version "4.8.4"
   resolved "https://registry.yarnpkg.com/socket.io-client/-/socket.io-client-4.8.4.tgz#98865b4b55abe0658f4bff5ca3ed583fbd0fc945"
   integrity sha512-7wjKAvVXYOJsbmUgkWbnhPD4bFpkqrUR0++XOjpGFmqDqsqV1CI93VTraeExLxpjxEqrWgFoSRZu1ihjLWfkAA==
@@ -10561,7 +10591,7 @@ socket.io-parser@~4.2.4:
     "@socket.io/component-emitter" "~3.1.0"
     debug "~4.4.1"
 
-socket.io@^4.8.1:
+socket.io@^4.8.3:
   version "4.8.4"
   resolved "https://registry.yarnpkg.com/socket.io/-/socket.io-4.8.4.tgz#24bbb030792ce328ec3b73578b0dd8e63db7bbb7"
   integrity sha512-9ZV9zg8vN8hO3Y25DhR7nUkJ1VDnBhq5O/JrXhFT9s6+F0gqytSASTHVfCFc2mJXaTfARroErplXlzFWwETZqQ==
@@ -11171,6 +11201,11 @@ timers-ext@^0.1.8:
   dependencies:
     es5-ext "^0.10.64"
     next-tick "^1.1.0"
+
+tiny-invariant@^1.3.3:
+  version "1.3.3"
+  resolved "https://registry.yarnpkg.com/tiny-invariant/-/tiny-invariant-1.3.3.tgz#46680b7a873a0d5d10005995eb90a70d74d60127"
+  integrity sha512-+FbBPE1o9QAYvviau/qC5SE3caw21q3xkvWKBtja5vgqOWIHHJ3ioaq1VPfn/Szqctz2bU/oYeKd9/z5BL+PVg==
 
 tinyclip@^0.1.12:
   version "0.1.15"
